@@ -23,6 +23,11 @@ WHERE c.status <> 'Out of Service'
   AND c.transmission = 'Automatic'
   AND c.seats       >= 5
   AND c.daily_rate  <= 100
+AND c.brand      = 'Kia'
+AND c.model      = 'Sportage'
+AND c.model_year = 2023
+AND c.color      = 'Black'
+AND c.fuel_type  = 'Petrol'
   AND NOT EXISTS (            
         SELECT 1 FROM Reservation r
         WHERE r.car_id = c.car_id
