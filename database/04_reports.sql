@@ -41,6 +41,6 @@ ORDER BY r.start_date;
 
 SELECT DATE(payment_date) AS pay_day, COUNT(*) AS payments_count, SUM(amount) AS total_amount
 FROM Payment
-WHERE DATE(payment_date) BETWEEN '2026-11-01' AND '2026-12-11'
+WHERE DATE(payment_date) BETWEEN '2026-11-01' AND CURDATE()
 GROUP BY DATE(payment_date)
 ORDER BY pay_day;
