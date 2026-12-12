@@ -22,7 +22,7 @@ INSERT INTO Car(plate_id, brand, model, model_year, color, category, transmissio
 
 INSERT INTO Maintenance(car_id, start_date, end_date) VALUES
  (4, '2026-11-10', '2026-11-15'),
- (8, '2026-12-01', NULL);
+ (8, '2026-12-01', '2026-12-05');
 
 INSERT INTO Reservation(customer_id, car_id, pickup_office_id, return_office_id, start_date, end_date, status, total_amount) VALUES
  (1, 1, 1, 1, '2026-11-02', '2026-11-05', 'Returned',  180),
