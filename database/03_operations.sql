@@ -7,7 +7,7 @@ INSERT INTO Maintenance(car_id, start_date) VALUES (9, CURDATE());
 
 
 UPDATE Car SET status = 'Active' WHERE car_id = 9;
-UPDATE Maintenance SET end_date = CURDATE() WHERE car_id = 9 AND end_date IS NULL;
+UPDATE Maintenance SET end_date = CURDATE() WHERE car_id = 9;
 
 
 INSERT INTO Customer(first_name, last_name, email, password, phone, country, license_no)
